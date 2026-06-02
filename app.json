@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "Map Reel",
+    "slug": "map-reel",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "extra": {
+      "EXPO_PUBLIC_API_BASE_URL": "http://127.0.0.1:8000/api/v1"
+    },
+    "scheme": "mapreel",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#1A8434"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.mapreel.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Map Reel needs camera access to record 3-second video clips for your trips.",
+        "NSMicrophoneUsageDescription": "Map Reel needs microphone access to record audio with your video clips.",
+        "NSPhotoLibraryUsageDescription": "Map Reel saves video clips and merged reels to your photo library.",
+        "NSLocationWhenInUseUsageDescription": "Map Reel uses your location to show nearby places and tag video clips.",
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true,
+          "NSAllowsArbitraryLoads": true
+        }
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1A8434"
+      },
+      "package": "com.mapreel.app",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-camera",
+      "expo-media-library",
+      "expo-location",
+      "expo-secure-store",
+      "expo-sqlite",
+      "expo-font",
+      "expo-av",
+      "expo-web-browser",
+      "./plugins/withFmtPatch"
+    ]
+  }
+}
